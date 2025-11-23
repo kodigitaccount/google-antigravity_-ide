@@ -1,0 +1,111 @@
+=================== WORKSHOP ====================
+Google Antigravity – Agentic Development Platform
+👨‍🏫 By Mr. Prakash Senapati
+📅 23rd Nov @ 10:15 AM (IST)
+🔗 Zoom Link: https://zoom.us/j/84407563231
+
+live streaming -- https://www.youtube.com/watch?v=vOIGoVEtAfk
+=================================================
+
+1- My Introduction -- https://www.linkedin.com/in/kodi-prakash-senapati-a95a60182/
+
+2- Antigravity is Agentic Ai IDE 
+	
+	IDE - integrated development environment 
+	user car write the code, fix the bug 
+
+popular Ide's ---> vs code, PyCharm, jupyter, spyder
+
+most recent ide which company are using as -->
+	cursor ide 
+	cline
+	google adk
+	kiro
+	intelliject
+	eclipse
+	Antigravity IDE -- Google last week  
+
+Most of ide
+	
+	you get know what could be reason  company are layoff 
+	why this ides are important
+
+3- agenda today --> 
+   Install antigravity in our system mac or windos 
+   How to work with them 
+   Intro to google deepmind & 
+   Explore gemini 3
+   New batch annoucment 
+   Q & a 
+
+4- Antigraviy Installation
+ 
+google - antigravity google ide - download -  install the ide 
+click -- next - workflow(start fresh)- nex - next -- sign in gmail account
+
+
+	
+ide vs agentic ai ide 
+
+ide -- user or developer need to write code 
+
+agentic ai ide -- instead user (an agent is writing the code)
+			google antigravity inbuild agent is available 
+		llm model == gemini
+		write the code for us 
+
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+==================================================
+Generative AI & Agentic AI  with Python @ 5:30 PM (IST) 
+Webinar Link: https://zoom.us/j/84122495212
+Registration Link: https://us06web.zoom.us/webinar/register/WN_qn0STmrAR4uppU_FoO04gA
+
+=================
+2Days Recording
+Day1: https://www.youtube.com/watch?v=PBAfL60LyE8&t=1349s
+Day2: https://www.youtube.com/watch?v=oKzJ5BE8vVc&t=2460s
+==============================================================================
+YOUTUBE PLAYLIST -->
+------
+1. Agentic AI Plalist --> 
+www.youtube.com/playlist?list=PLVlQHNRLflP8Pt3wVlRWRaXZXi79cIwSq
+
+2. N8N Bootcamp --> https://www.youtube.com/watch?v=7iiwSKjKbRA&t=7054s
+
+3. Hugging Face Bootcamp --> https://www.youtube.com/watch?v=QSWFG7Rj9c4&t=7646s
+   
+4. Data Analytics & Business Analytics -->  
+https://www.youtube.com/playlist?list=PLVlQHNRLflP-BgYmMlM8YQpvQM2J99HE0
+
+5. Generative AI -->
+https://www.youtube.com/playlist?list=PLVlQHNRLflP81c99eg7UhkVZxwPvhTddM
+
+6. Azur AI
+https://www.youtube.com/playlist?list=PLVlQHNRLflP8JthpjvJFaofUkJS1A7qa1
+
+7. Resume Building Bootcamp for Data Analytics, BA, Data Science & GEN AI Roles è
+https://www.youtube.com/playlist?list=PLVlQHNRLflP-SaPff3325gkISMHEznEix
+==============================================================================
+
+
